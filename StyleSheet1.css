@@ -1,0 +1,692 @@
+﻿html{
+    scroll-behavior: smooth;
+    background-color: #1e1e1e !important;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+
+#product1 {
+    background-color: #19191a !important;
+}
+
+.navbar {
+    background-color: #19191a !important;
+    gap: 20px;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    margin: 10px;
+    font-size: 15px;
+}
+
+.navbar-nav .nav-item:hover {
+    background-color: gray;
+    border-radius: 10px;
+    width: auto;
+    height: auto;
+    text-align: center;
+}
+
+@media (max-width: 992px) {
+    .navbar-collapse.collapsing {
+        display: flex !important;
+        justify-content: center;
+    }
+
+    .navbar-collapse.collapse.show {
+        display: flex !important;
+        justify-content: center;
+    }
+
+    .navbar-brand{
+        display:none !important;
+    }
+}
+
+#special-link {
+    background-color: gray;
+    border-radius: 10px;
+    width: auto;
+    height: auto;
+    text-align: center;
+}
+
+.navbar-toggler .navbar-toggler-icon {
+    background-color: white !important;
+    border-color: white;
+}
+
+.nav-bar img {
+    height: 50px;
+}
+/*              FOOTER                  */
+#footer {
+    padding-top: 50px;
+    background-color: #000000;
+    margin: 0px;
+}
+
+@media(max-width:1024px) {
+    #footer {
+        padding-top: 0px;
+    }
+}
+
+@media(max-width:550px) {
+    #footer {
+        padding-top: 30px;
+    }
+}
+
+/*              DIV PRVI                */
+#divPrvi {
+    min-height: 450px;
+    height: auto;
+    width: 100% !important;
+    margin: 0px;
+    padding: 0px !important;
+}
+#divDrugi {
+    width: 100% !important;
+    margin: 0px !important;
+    min-height:500px;
+    background-color:yellow;
+    padding:0px !important;
+}
+#divTreci {
+    background: linear-gradient(to bottom, #19191a, #111418, #0a0a0a);
+    box-shadow: 15px 0px 0px rgba(0, 0.4, 0.6, 0.8);
+    z-index:2;
+    min-height:500px;
+}
+#SLIKAdiv {
+    height: 300px;
+    width: 100%;
+    background-image: url('img/dk3ai-removebg-preview.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+#child12 {
+    z-index: 1;
+    min-height:500px;
+    background-image: url('img/webdev.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+#tekst1 {
+    display: flex;
+    gap: 1rem;
+    font-size: 2rem;
+    font-family: "Segoe UI", sans-serif;
+    font-weight: 500;
+    color: white;
+}
+.rec {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+.delay1 {
+    animation-delay: 0.3s;
+}
+.delay2 {
+    animation-delay: 0.9s;
+}
+.delay3 {
+    color: #d2a74e;
+    animation-delay: 1.5s;
+}
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes fadeZoom {
+    0% {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+.logo-anim {
+    animation: fadeZoom 1s ease-out;
+}
+
+@media (max-width:790px){
+    #tekst1{
+        font-size:1.9rem;
+        gap:0.6rem;
+    }
+    #divTreci {
+        box-shadow: 0px 15px 10px rgba(0, 0.4, 0.6, 0.8);
+    }
+}
+
+/*----------------------DIV DRUGI-------------------*/
+#div21 {
+    background-color: #0A0A0B;
+    width:100%;
+    min-height:500px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.div211 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:100%;
+    min-height:500px;
+}
+#div22 {
+/*    height: 400px;*/
+    height:500px;
+    position: relative;
+    text-align: center;
+}
+#div23 {
+    height: 500px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.line-wrapper {
+    position: relative;
+    min-height: 100px;
+    display: flex;
+    align-items: flex-start;
+    margin-top: 30px;
+}
+
+.line-horizontal {
+    width: 80%;
+    height: 2px;
+    /*    background-color: #c9a94d;*/
+    background: linear-gradient(to right, #c9a94d, #B8860B);
+    margin: auto;
+    margin-top: 70px;
+
+}
+
+.line-vertical {
+    width: 2px;
+    height: 80%;
+    background: linear-gradient(to top, #c9a94d, #B8860B);
+    position: absolute;
+    top: 30px;
+    right: 100px;
+}
+#naslov1 {
+    font-size: 2.2rem;
+    font-family: "Segoe UI", sans-serif;
+    color:white;
+    margin-top:20px;
+}
+.rec4 {
+    color: #c9a94d;
+}
+
+.fade-in-top {
+    opacity: 0;
+    transform: translateY(-40px);
+    transition: opacity 2s ease-out, transform 2s ease-out;
+}
+
+    .fade-in-top.visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+.slide-in-left {
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: opacity 2s ease-out, transform 2s ease-out;
+}
+
+    .slide-in-left.visible {
+        opacity: 1;
+        transform: translateX(0);
+    }
+#bulletlista1 {
+    font-family: "Segoe UI", sans-serif;
+    font-size: 1.6rem;
+    color: white;
+}
+#bulletlista1 li {
+    margin-bottom:10px;
+}
+/* Manja visina na srednjim ekranima (768px do 991px) */
+@media (max-width: 991.98px) {
+    #div22 {
+        height: 200px !important; /* ili koliko ti odgovara */
+    }
+    #bulletlista1 li{
+        margin-bottom:20px;
+    }
+}
+
+
+/*  ------------------------------------   DRUGA STRANICA --------------------------*/
+/*---------SIDE BAR_ NAV_--------------*/
+#sidebar {
+    background: linear-gradient(to bottom, #111, #333);
+    color: #f8f9fa;
+    min-height: 100vh;
+    overflow-wrap: break-word; /* ↩️ Prelama duge reči */
+    word-break: break-word;
+    display:flex;
+    justify-content:center;
+    align-items:start;
+}
+.sidebar1 li{
+    font-size: 1.3rem;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.main-container {
+    padding: 1rem;
+    background-color: #19191a; 
+}
+
+.image-box img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.text-box {
+    margin-top: 1rem;
+    background-color: #2c2c2c;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+
+#SlikaTest {
+    transition: transform 0.6s ease;
+}
+
+#SlikaTest:hover {
+    transform: scale(1.1) translate(+15px);
+}
+
+#kompanijaAbout {
+    background: linear-gradient(to bottom, #111, #333);
+    color:white;
+    padding:20px;
+    font-size:1.5rem;
+    text-align:center;
+}
+
+@media (max-width: 768px) {
+    .sidebar1 li {
+        font-size: 0.9rem;
+        max-width: 100%;
+    }
+
+    #sidebar {
+        align-items: center;
+        min-height: unset !important;
+        height: 350px !important;
+    }
+    #kompanijaAbout{
+        font-size: 1.2rem;
+        padding: 10px;
+    }
+}
+/*          KONTAKT FORMA           */
+
+#forma1 {
+    background: linear-gradient(135deg, #0a0a0a 0%, #222 25%, #444 50%, #222 75%, #0a0a0a 100%);
+    border: 2px solid #555;
+    border-radius: 10px;
+    padding: 8px;
+    background-color: #111;
+    color: #eee;
+}
+#positionElement {
+    width: 100%;
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#errorElement {
+    display: none;
+    text-align:center;
+    background-color: lightgrey;
+    width: 50%;
+    min-height: 100px;
+    border: 2px solid red;
+    border-radius: 10px;
+}
+
+/*          DEMO HTMLL          */
+#projekti1 {
+    background-color: #19191a;
+    min-height: 400px;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#projekti2 {
+    min-height: 300px;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+}
+.projekat {
+    background: linear-gradient(to bottom, #2c2c2c, #bcbcbc);
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+}
+    .projekat.active {
+        overflow: visible;
+        background: linear-gradient(to bottom, #2c2c2c, #bcbcbc);
+        border: 2px solid black;
+        border-radius: 10px;
+        width: 100%;
+        height: 300px !important;
+        display: flex;
+        align-items: center;
+        padding-top: 40px;
+        padding-bottom: 40px;
+        min-height: 300px;
+        height: auto;
+    }
+
+.projektiNaslov{
+    font-size:1.5rem;
+    color:black;
+}
+
+.opisJS {
+    white-space: pre-line;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-family: 'Segoe UI', sans-serif;
+}
+@media (max-width: 768px) {
+    .opisJS {
+        font-size: 1.2rem;
+    }
+}
+
+/***************            delatnosti          ------------------*/
+
+#div-naslovZ1 {
+    margin-top: 60px;
+    height: 50px;
+    width: 100%;
+    text-align: center;
+    font-size: 2rem;
+    color: white;
+    margin-bottom: 20px;
+}
+
+#DIV-Z {
+    height: 400px;
+    width: 100%;
+    padding: 10px;
+    margin-top: 60px;
+    background: linear-gradient( 135deg, #19191a 0%, #141414 100% );
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    font-size: 1.8rem;
+    color: white;
+    border-radius: 15px;
+    transform: translateY(100px);
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+    #DIV-Z img {
+        width: 40%;
+        height: auto;
+        padding-top:100px;
+    }
+
+
+#DIV-Z1 {
+    height: 400px;
+    width: 100%;
+    padding: 10px;
+    margin-top: 60px;
+    background: linear-gradient( 135deg, #19191a 0%, #141414 100% );
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    font-size: 1.7rem;
+    border-radius: 15px;
+    color: white;
+    margin-bottom: 100px;
+}
+
+    #DIV-Z1 img {
+        width: 40%; /* Set image width to 30% of the parent div */
+        height: auto;
+        padding-top: 100px;
+    }
+
+
+@media (max-width:1024px){
+    #DIV-Z {
+        margin-top: 80px;
+        height: 600px;
+        font-size: 1.5rem;
+    }
+
+        #DIV-Z img {
+            padding-top: 0px;
+            margin-bottom: 20px;
+            width: 40%;
+            height: auto;
+        }
+
+    #DIV-Z1 {
+        margin-top: 80px;
+        height: 600px;
+        font-size: 1.5rem;
+    }
+
+        #DIV-Z1 img {
+            padding-top: 0px;
+            margin-bottom: 20px;
+            width: 40%;
+            height: auto;
+        }
+}
+
+
+#wrapwrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:300px;
+    width:100%;
+}
+.shine-wrapper.small {
+    position: relative;
+    display: inline-block;
+    width: 400px; /* Manja širina */
+    height: auto;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+    .shine-wrapper.small img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+.shine-overlay {
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient( 120deg, transparent 0%, rgba(255, 255, 255, 0.08) 50%, transparent 100% );
+    animation: shineWave 2.0s ease-out forwards;
+    pointer-events: none;
+}
+
+@keyframes shineWave {
+    0% {
+        left: -100%;
+    }
+
+    100% {
+        left: 0%;
+    }
+
+}
+
+
+/* -------------------------- TIM STRANICA  ------------------------*/
+#timVeliki1 {
+    width: 90%;
+    min-height: 300px;
+    background-color: #CCCCCC;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+    border: 2px solid black;
+    border-radius: 10px;
+    text-align: center;
+}
+#timMali1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+
+}
+#timSlika {
+    min-height: 300px;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+}
+#timSlika1{
+    height:auto;
+    width:200px;
+    transition: transform 0.6s ease;
+}
+    #timSlika1:hover{
+        transform: scale(1.1) translate(-5px);
+    }
+#timVeliki1:hover {
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+}
+
+#timVeliki2 {
+    width: 90%;
+    min-height: 300px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:50px;
+}
+.timSlika2 {
+    height: 300px;
+    width: 50%;
+    background-color: #CCCCCC;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+    transition: transform 0.6s ease, box-shadow 0.6s ease;
+    transform-style: preserve-3d;
+}
+    .timSlika2:hover {
+        transform: rotateY(25deg) rotateX(8deg) scale(1.05);
+        box-shadow: 0 0 20px rgba(255, 255, 255, 0.4); /* dodatni na hover */
+    }
+#timSlika3 {
+    height: auto;
+    width: 200px;
+}
+#timSlika4{
+    height:auto;
+    width:200px;
+}
+#DIV-Z2 {
+    height: 450px;
+    width: 85%;
+    padding-top: 30px;
+    padding: 30px;
+    margin-top: 60px !important;
+    background: linear-gradient( 135deg, #19191a 0%, #1a1a1a 50%, #0f0f0f 100% );
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+    border: 1px solid #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 1.5rem;
+    border-radius: 15px;
+    margin: auto;
+    margin-bottom: 50px;
+    color: white;
+}
+
+    #DIV-Z2 img { 
+        width: 500px;
+        height: 100px;
+        padding-top:-50px;
+    }
+
+@media (max-width:600px) {
+    #timMali1 {
+        padding-top: 50px;
+        flex-direction: column;
+        font-size: 1.4rem;
+    }
+
+    #timSlika1 {
+        width: 150px;
+        height: auto;
+        padding-top: 20px;
+        padding-bottom: -20px;
+    }
+
+    #DIV-Z2 {
+        font-size: 1.4rem;
+        height: 650px;
+    }
+
+        #DIV-Z2 img {
+            width: 110%;
+            height: 80px;
+        }
+}
